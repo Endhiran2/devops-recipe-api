@@ -8,7 +8,7 @@ variable "tf_state_lock_table" {
   default     = "devops-recipe-app-api-tf-lock"
 }
 
-variable "Project" {
+variable "project" {
   description = "Project name for tagging resouces"
   default     = "recipe-app-api"
 }
